@@ -1,0 +1,37 @@
+body {
+  background-color: #f3f6fa;
+  color: #18243a;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 0 20px;
+}
+
+.my-work {
+  margin: 20px 0;
+}
+
+.work-card {
+  background-color: white;
+  border: 1px solid #c9d4e3;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  padding: 16px;
+}
+
+figure {
+  margin: 18px 0;
+}
+
+.work-card img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.work-card iframe {
+  display: block;
+  max-width: 100%;
+  border: 0;
+}
